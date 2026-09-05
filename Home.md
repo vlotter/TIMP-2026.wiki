@@ -44,7 +44,7 @@ timp26/
 
 ### Use Case (Диаграмма вариантов использования)
 ![Use Case Diagram](Docs/UseCase.png "Диаграмма прецедентов")
-*(Изображение генерируется на основе файла Docs/UseCase.puml)*
+(https://github.com/vlotter/TIMP-2026/blob/main/Docs/UseCase.png)
 
 ### Class Diagram (Диаграмма классов)
 ![Class Diagram](Docs/ClassDiagram.png "Диаграмма классов")
