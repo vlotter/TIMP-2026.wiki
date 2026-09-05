@@ -43,9 +43,9 @@ timp26/
 ## UML Диаграммы
 
 ### Use Case (Диаграмма вариантов использования)
-![Use Case Diagram](Docs/UseCase.png "Диаграмма прецедентов")
+![Use Case Diagram](https://github.com/vlotter/TIMP-2026/blob/main/Docs/UseCase.png)
 
 ### Class Diagram (Диаграмма классов)
-![Class Diagram](Docs/Classed.png "Диаграмма классов")
+![Class Diagram](https://github.com/vlotter/TIMP-2026/blob/main/Docs/Classes.png)
 
 ---
