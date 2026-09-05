@@ -49,3 +49,5 @@ timp26/
 ### Class Diagram (Диаграмма классов)
 ![Class Diagram](Docs/ClassDiagram.png "Диаграмма классов")
 *(Изображение генерируется на основе файла Docs/ClassDiagram.puml)*
+
+---
